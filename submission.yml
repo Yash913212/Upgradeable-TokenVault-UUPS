@@ -1,3 +1,6 @@
 name: upgradeable-token-vault-uups
 commands:
+  install: npm install
+  compile: npx hardhat compile
   test: npm test
+  deploy: npx hardhat run scripts/deploy-v1.js
